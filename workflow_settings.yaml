@@ -1,0 +1,4 @@
+defaultProject: data-whistle-dev
+defaultLocation: europe-west9
+defaultDataset: tdw_dev_staging
+defaultAssertionDataset: tdw_dev_assertions

@@ -1,0 +1,8 @@
+-- Modèle placeholder — sera remplacé par les vrais modèles staging
+config {
+  type: "view",
+  schema: "tdw_dev_staging",
+  description: "Placeholder staging football"
+}
+
+SELECT 1 AS placeholder
